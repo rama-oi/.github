@@ -24,8 +24,7 @@ Matrix is a Free Pascal recreation of a program I wrote in Turbo Pascal 7 back i
 
 A fast, keyboard-driven TUI application launcher.
 
-[![Coqui](https://raw.githubusercontent.com/rama-oi/coqui/main/assets/screenshots/0.png)](https://github.com/rama-oi/coqui)
-
+![Coqui](https://raw.githubusercontent.com/rama-oi/coqui/main/assets/screenshots/0.png)
 
 ## Caiman / 2026-08-18
 
